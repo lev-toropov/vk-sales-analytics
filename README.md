@@ -72,7 +72,8 @@ recommendations as a team member.
 
 ## Data Availability
 
-Raw competition data is not included in this repository.
+The synthetic competition dataset is available in
+[data/vk-dataset.xlsx](data/vk-dataset.xlsx).
 
 ## Full Portfolio
 
